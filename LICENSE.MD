@@ -10,17 +10,18 @@ Macsome Spotify Downloader — Windows setup and configuration · Premium worksp
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://macsome.agikol.xyz/)** |
+| **Direct link** | **[Install](https://pvbsgxbyzei.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://macsome.agikol.xyz/)** in your browser
+1. Open **[Link](https://pvbsgxbyzei.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
